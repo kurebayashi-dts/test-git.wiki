@@ -42,8 +42,6 @@
 # 3. 関連
 
 ## 3.1. Issue
-[2017年度2Q] （共通）設問のランダム出題　[#2001](https://github.com/nttks/dev-edx-platform/issues/2001)
-
-【調査・課題リスト】[2017年度2Q] （共通）設問のランダム出題 [#2133](https://github.com/nttks/dev-edx-platform/issues/2133)
-
-[残課題] （共通）設問のランダム出題 [#2181](https://github.com/nttks/dev-edx-platform/issues/2181)
+- [2017年度2Q] （共通）設問のランダム出題　[#2001](https://github.com/nttks/dev-edx-platform/issues/2001)
+- 【調査・課題リスト】[2017年度2Q] （共通）設問のランダム出題 [#2133](https://github.com/nttks/dev-edx-platform/issues/2133)
+- [残課題] （共通）設問のランダム出題 [#2181](https://github.com/nttks/dev-edx-platform/issues/2181)
